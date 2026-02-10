@@ -87,7 +87,7 @@ app.post("/bfhl", async (req, res) => {
     throw new Error("Invalid AI input");
 
   const aiRes = await axios.post(
-    "https://generativelanguage.googleapis.com/v1/models/gemini-pro:generateContent",
+    "https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent",
     {
       contents: [
         {
